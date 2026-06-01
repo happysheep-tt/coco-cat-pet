@@ -1,0 +1,12 @@
+{
+  "name": "Coco",
+  "displayName": "Coco",
+  "slug": "coco",
+  "description": "A cozy tuxedo cat keeping you company while you code.",
+  "tags": ["cat", "tuxedo", "cozy"],
+  "author": "tiffanych",
+  "version": "1.0.0",
+  "frame": { "width": 192, "height": 208 },
+  "grid": { "cols": 8, "rows": 9 },
+  "animations": { "idle": { "row": 0, "frames": 6, "durationMs": 1100 } }
+}
